@@ -1,0 +1,1 @@
+{"config":{"lang":["en"],"separator":"[\\s\\-]+","pipeline":["stopWordFilter"],"fields":{"title":{"boost":1000.0},"text":{"boost":1.0},"tags":{"boost":1000000.0}}},"docs":[{"location":"","title":"outgas-model","text":"<p>Welcome.</p> <pre><code>from outgas_model import hello\nhello(\"world\")\n</code></pre>"},{"location":"reference/","title":"API Reference","text":""}]}
